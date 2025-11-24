@@ -1,0 +1,26 @@
+# Логи
+*.log
+
+# Кеш
+cache/
+tmp/
+
+# Секреты
+*.env
+secret.txt
+
+# node_modules
+node_modules/
+
+# Python cache
+__pycache__/
+
+# VS Code
+.vscode/
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# Backup files
+*.bak
